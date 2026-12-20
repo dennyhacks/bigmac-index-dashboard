@@ -2,6 +2,8 @@
 
 By Denny Mathew | [GitHub](https://github.com/dennyhacks) | [LinkedIn](https://www.linkedin.com/in/denny-mathew-/)
 
+**[Open the live dashboard](https://dennyhacks.github.io/bigmac-index-dashboard/dashboard.html)**
+
 A small data project on The Economist's Big Mac Index: where a Big Mac is cheap or expensive, and how that changed since 2000.
 
 ## What is in this folder
